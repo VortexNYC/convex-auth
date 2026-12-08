@@ -1,0 +1,7 @@
+self-hosted-runner:
+  labels:
+    - jog
+    - jog-4vcpu
+    - jog-8vcpu
+    - jog-16vcpu
+    - jog-32vcpu

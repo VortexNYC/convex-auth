@@ -20,7 +20,7 @@ jobs:
   gate:
     # Only the no-release label changes this gate's decision.
     if: ${{ (github.event.action != 'labeled' && github.event.action != 'unlabeled') || github.event.label.name == 'no-release' }}
-    runs-on: blacksmith-2vcpu-ubuntu-2404
+    runs-on: jog
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
